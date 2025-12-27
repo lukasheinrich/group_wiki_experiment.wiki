@@ -3,3 +3,5 @@ Welcome to the Data Science in Physics Group Wiki. This is the main space to hos
 ## Quick Links
 
 [[Who is who]]
+
+[[Publications]]
