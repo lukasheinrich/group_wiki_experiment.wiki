@@ -1,0 +1,31 @@
+## 2025
+
+1. [[Strategic White Paper on AI Infrastructure for Particle, Nuclear, and Astroparticle Physics]]
+2. [[Large Physics Models - towards a collaborative approach with large language models and foundation models]]
+3. [[Machine Learning for the Cluster Reconstruction in the CALIFA Calorimeter at R3B]]
+4. [[Data preservation in high energy physics (2025)]]
+5. [[Double Descent and Overparameterization in Particle Physics Data]]
+6. [[maria goes NIFTy]]
+7. [[Reinterpretation and preservation of data and analyses in HEP]]
+8. [[aim-resolve]]
+
+## 2024
+
+1. [[Masked Particle Modeling on Sets - Towards Self-Supervised High Energy Physics Foundation Models]]
+2. [[Finetuning HEP]] 
+3. [[Combined Tracking with GNN + CKF]] 
+4. [[Constructing model-agnostic likelihoods, a method for the reinterpretation of particle physics results]]
+5. [[Neural Simulation-Based Inference of the Neutron Star Equation of State directly from Telescope Spectra]]
+6. [[Analysis Facilities White Paper]]
+7. [[Scalable ATLAS pMSSM computational workflows using containerised REANA reusable analysis platform]]
+8. [[PHYSLITE - A new reduced common data format for ATLAS]]
+9. [[Dark Matter Science Project (CHEP Proceedings)]]
+10. [[Accelerating science: The usage of commercial clouds in ATLAS Distributed Computing]]
+11. [[Efficient Search for New Physics Using Active Learning in the ATLAS Experiment]]
+12. [[Framework for custom event sample augmentations for ATLAS analysis data]]
+13. [[Optimization Using Pathwise Algorithmic Derivatives of Electromagnetic Shower Simulations]]
+14.  [[Total cost of ownership and evaluation of Google cloud resources for the ATLAS experiment at the LHC]] 
+15. [[Profile Likelihoods in Cosmology - When, Why and How illustrated with ΛΛCDM, Massive Neutrinos and Dark Energy]]
+16. [[Is Tokenization Needed for Masked Particle Modelling? ]]
+17. [[HGPflow: Extending Hypergraph Particle Flow to Collider Event Reconstruction]]
+18. [[Flow Annealed Importance Sampling Bootstrap meets Differentiable Particle Physics]]
